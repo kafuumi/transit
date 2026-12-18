@@ -1,0 +1,15 @@
+# build
+*.a
+*.o
+*.so
+*.lib
+
+build/
+cmd/transit/transit
+cmd/transit/config.toml
+
+# ide
+.zed/
+.helix/
+.vscode/
+.idea/
